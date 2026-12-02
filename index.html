@@ -1,15 +1,19 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Visual Branding & Strategi Konten Digital untuk UMKM — Presentasi Interaktif</title>
-  <meta name="description" content="Presentasi web interaktif 14 slide mengenai Visual Branding dan Strategi Konten Digital untuk UMKM dengan bahasa lugas dan huruf besar ramah proyektor." />
+  <meta name="description"
+    content="Presentasi web interaktif 14 slide mengenai Visual Branding dan Strategi Konten Digital untuk UMKM dengan bahasa lugas dan huruf besar ramah proyektor." />
 
   <!-- Google Fonts: Plus Jakarta Sans (Headings) & Inter (Body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -34,20 +38,25 @@
 
   <link rel="stylesheet" href="style.css" />
 </head>
+
 <body class="warm-canvas-bg select-none sm:select-auto">
 
   <!-- =====================================================================
        TOP HEADER BAR: JUDUL, PROGRESS BAR, TOMBOL HURUF (A / A+), & ALAT CEPAT
        ===================================================================== -->
-  <header class="h-[62px] border-b border-slate-200 bg-white/95 backdrop-blur-md px-4 sm:px-8 flex items-center justify-between gap-3 relative z-30">
+  <header
+    class="h-[62px] border-b border-slate-200 bg-white/95 backdrop-blur-md px-4 sm:px-8 flex items-center justify-between gap-3 relative z-30">
     <!-- Top Progress Bar -->
     <div class="absolute bottom-0 left-0 right-0 h-[4px] bg-slate-200">
-      <div id="top-progress-bar" class="h-full bg-gradient-to-r from-terracotta to-emeraldSage transition-all duration-300" style="width: 7.14%;"></div>
+      <div id="top-progress-bar"
+        class="h-full bg-gradient-to-r from-terracotta to-emeraldSage transition-all duration-300"
+        style="width: 7.14%;"></div>
     </div>
 
     <!-- Left: Brand Badge & Deck Title -->
     <div class="flex items-center gap-3 min-w-0">
-      <button id="btn-home-logo" type="button" title="Kembali ke Slide 1" class="w-9 h-9 rounded-xl bg-terracotta text-white flex items-center justify-center font-heading font-extrabold text-sm shadow-sm shrink-0 cursor-pointer hover:bg-amber-600 transition">
+      <button id="btn-home-logo" type="button" title="Kembali ke Slide 1"
+        class="w-9 h-9 rounded-xl bg-terracotta text-white flex items-center justify-center font-heading font-extrabold text-sm shadow-sm shrink-0 cursor-pointer hover:bg-amber-600 transition">
         VB
       </button>
       <div class="truncate">
@@ -63,17 +72,22 @@
     <!-- Right: Projector Font Scale Toggle + Quick Controls -->
     <div class="flex items-center gap-2 shrink-0">
       <!-- Font Size Toggle: Normal (A) vs Projector Mode (A+) -->
-      <div class="inline-flex rounded-xl bg-creamBg p-0.5 border border-slate-300" role="group" aria-label="Pengaturan ukuran huruf">
-        <button id="btn-font-normal" type="button" title="Ukuran Huruf Standar" class="px-2.5 py-1 rounded-lg text-xs sm:text-sm font-bold bg-espresso text-white transition cursor-pointer">
+      <div class="inline-flex rounded-xl bg-creamBg p-0.5 border border-slate-300" role="group"
+        aria-label="Pengaturan ukuran huruf">
+        <button id="btn-font-normal" type="button" title="Ukuran Huruf Standar"
+          class="px-2.5 py-1 rounded-lg text-xs sm:text-sm font-bold bg-espresso text-white transition cursor-pointer">
           A
         </button>
-        <button id="btn-font-large" type="button" title="Perbesar Huruf +15% untuk Proyektor Kelas" class="px-2.5 py-1 rounded-lg text-xs sm:text-sm font-bold text-espresso hover:bg-slate-200 transition cursor-pointer">
+        <button id="btn-font-large" type="button" title="Perbesar Huruf +15% untuk Proyektor Kelas"
+          class="px-2.5 py-1 rounded-lg text-xs sm:text-sm font-bold text-espresso hover:bg-slate-200 transition cursor-pointer">
           A+
         </button>
       </div>
 
       <!-- Slide Overview Drawer Trigger -->
-      <button id="btn-toggle-overview" type="button" aria-label="Buka Daftar Semua Slide" title="Daftar Slide (Tombol Esc)" class="px-3 py-1.5 rounded-xl bg-creamBg hover:bg-slate-200/70 border border-slate-300 text-xs sm:text-sm font-semibold text-espresso flex items-center gap-1.5 transition cursor-pointer">
+      <button id="btn-toggle-overview" type="button" aria-label="Buka Daftar Semua Slide"
+        title="Daftar Slide (Tombol Esc)"
+        class="px-3 py-1.5 rounded-xl bg-creamBg hover:bg-slate-200/70 border border-slate-300 text-xs sm:text-sm font-semibold text-espresso flex items-center gap-1.5 transition cursor-pointer">
         <svg class="w-4 h-4 text-terracotta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
           <rect x="3" y="3" width="7" height="7" rx="1" />
           <rect x="14" y="3" width="7" height="7" rx="1" />
@@ -84,7 +98,9 @@
       </button>
 
       <!-- Speaker Notes Toggle -->
-      <button id="btn-toggle-notes" type="button" aria-label="Tampilkan Catatan Pembicara" title="Catatan Pembicara (Tombol N)" class="px-3 py-1.5 rounded-xl bg-creamBg hover:bg-slate-200/70 border border-slate-300 text-xs sm:text-sm font-semibold text-espresso flex items-center gap-1.5 transition cursor-pointer">
+      <button id="btn-toggle-notes" type="button" aria-label="Tampilkan Catatan Pembicara"
+        title="Catatan Pembicara (Tombol N)"
+        class="px-3 py-1.5 rounded-xl bg-creamBg hover:bg-slate-200/70 border border-slate-300 text-xs sm:text-sm font-semibold text-espresso flex items-center gap-1.5 transition cursor-pointer">
         <svg class="w-4 h-4 text-emeraldSage" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
           <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
           <polyline points="14 2 14 8 20 8" />
@@ -95,9 +111,11 @@
       </button>
 
       <!-- Fullscreen Toggle -->
-      <button id="btn-fullscreen" type="button" aria-label="Layar Penuh" title="Layar Penuh (Tombol F)" class="p-2 rounded-xl bg-creamBg hover:bg-slate-200/70 border border-slate-300 text-espresso transition cursor-pointer">
+      <button id="btn-fullscreen" type="button" aria-label="Layar Penuh" title="Layar Penuh (Tombol F)"
+        class="p-2 rounded-xl bg-creamBg hover:bg-slate-200/70 border border-slate-300 text-espresso transition cursor-pointer">
         <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-          <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"
+            stroke-linecap="round" stroke-linejoin="round" />
         </svg>
       </button>
     </div>
@@ -111,13 +129,15 @@
     <!-- *******************************************************************
          SLIDE 1: COVER SLIDE
          ******************************************************************* -->
-    <section class="slide active" data-slide="1" data-title="Cover: Visual Branding & Strategi Konten Digital UMKM" data-era="Pembuka Presentasi"
+    <section class="slide active" data-slide="1" data-title="Cover: Visual Branding & Strategi Konten Digital UMKM"
+      data-era="Pembuka Presentasi"
       data-notes="Perkenalkan diri dan sampaikan topik presentasi: bagaimana UMKM lokal bisa bersaing dan dipercaya pembeli hanya dengan menata identitas visual dan konten digitalnya.">
       <div class="max-w-6xl mx-auto min-h-full flex flex-col justify-center py-2">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           <!-- Left Column: Title & Student Metadata -->
           <div class="lg:col-span-7 space-y-5">
-            <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-amber-100 border border-amber-300 text-amber-900 text-xs sm:text-sm font-bold">
+            <div
+              class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-amber-100 border border-amber-300 text-amber-900 text-xs sm:text-sm font-bold">
               <span class="w-2.5 h-2.5 rounded-full bg-emeraldSage"></span>
               <span>Proyek Presentasi Interaktif • Multimedia &amp; Desain Digital</span>
             </div>
@@ -130,52 +150,55 @@
             </h1>
 
             <p class="text-base sm:text-lg text-slate-700 leading-relaxed max-w-2xl">
-              Panduan praktis menyusun <strong class="text-espresso">identitas visual</strong>, memilih <strong class="text-terracotta">warna &amp; tipografi</strong>, serta merancang <strong class="text-emeraldSage">konten media sosial</strong> agar produk lokal tampil profesional.
+              Panduan praktis menyusun <strong class="text-espresso">identitas visual</strong>, memilih <strong
+                class="text-terracotta">warna &amp; tipografi</strong>, serta merancang <strong
+                class="text-emeraldSage">konten media sosial</strong> agar produk lokal tampil profesional.
             </p>
 
             <!-- Editable Student Metadata Card -->
-            <div class="editorial-card rounded-2xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-4 max-w-2xl border-l-4 border-l-terracotta">
+            <div
+              class="editorial-card rounded-2xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-4 max-w-2xl border-l-4 border-l-terracotta">
               <div class="space-y-3 min-w-0 flex-1">
                 <div class="flex items-center gap-3.5 min-w-0">
-                  <div class="w-12 h-12 rounded-xl bg-amber-100 border border-amber-300 flex items-center justify-center text-terracotta font-heading font-extrabold text-base shrink-0">
+                  <div
+                    class="w-12 h-12 rounded-xl bg-amber-100 border border-amber-300 flex items-center justify-center text-terracotta font-heading font-extrabold text-base shrink-0">
                     MA
                   </div>
                   <div class="min-w-0">
-                    <div id="presenter-name" contenteditable="true" title="Klik untuk mengedit Nama Mahasiswa" class="text-base sm:text-lg font-heading font-extrabold text-espresso outline-none focus:underline cursor-text truncate">
-                      Muhammad Ardhani Putra Pamungkas
+                    <div id="presenter-name" contenteditable="true" title="Klik untuk mengedit Nama Mahasiswa"
+                      class="text-base sm:text-lg font-heading font-extrabold text-espresso outline-none focus:underline cursor-text truncate">
+                      Dimas Ruri
                     </div>
                     <div class="flex flex-wrap items-center gap-2 text-sm text-slate-600 mt-0.5">
-                      <span id="presenter-nim" contenteditable="true" title="Klik untuk mengedit NIM" class="font-semibold text-emeraldSage outline-none focus:underline cursor-text">NIM: 2026XXXXXX</span>
-                      <span>•</span>
-                      <span>Klik nama/NIM untuk edit</span>
+                      <span id="presenter-nim" class="font-semibold text-emeraldSage">NIM: 1412240096</span>
                     </div>
                   </div>
                 </div>
 
                 <div class="border-t border-slate-200 pt-3 flex items-center gap-3.5 min-w-0">
-                  <div class="w-12 h-12 rounded-xl bg-emerald-100 border border-emerald-300 flex items-center justify-center text-emeraldSage font-heading font-extrabold text-base shrink-0">
+                  <div
+                    class="w-12 h-12 rounded-xl bg-emerald-100 border border-emerald-300 flex items-center justify-center text-emeraldSage font-heading font-extrabold text-base shrink-0">
                     DR
                   </div>
                   <div class="min-w-0">
-                    <div id="presenter-name-2" contenteditable="true" title="Klik untuk mengedit Nama Mahasiswa" class="text-base sm:text-lg font-heading font-extrabold text-espresso outline-none focus:underline cursor-text truncate">
-                      Dimas Ruri
+                    <div id="presenter-name-2" contenteditable="true" title="Klik untuk mengedit Nama Mahasiswa"
+                      class="text-base sm:text-lg font-heading font-extrabold text-espresso outline-none focus:underline cursor-text truncate">
+                      Muhammad ardhani putra pamungkas
                     </div>
                     <div class="flex flex-wrap items-center gap-2 text-sm text-slate-600 mt-0.5">
-                      <span id="presenter-nim-2" contenteditable="true" title="Klik untuk mengedit NIM" class="font-semibold text-emeraldSage outline-none focus:underline cursor-text">NIM: 2026XXXXXX</span>
-                      <span>•</span>
-                      <span>Klik nama/NIM untuk edit</span>
+                      <div class="flex flex-wrap items-center gap-2 text-sm text-slate-600 mt-0.5">
+                        <span id="presenter-nim" class="font-semibold text-emeraldSage">NIM: 1412240060</span>
+                      </div>
                     </div>
                   </div>
                 </div>
               </div>
-              <span class="text-xs font-bold text-espresso bg-creamBg px-3 py-1.5 rounded-lg border border-slate-300 shrink-0">
-                14 Slide Interaktif
-              </span>
             </div>
 
             <!-- CTA Button -->
             <div class="flex flex-wrap items-center gap-4 pt-1">
-              <button id="btn-start-deck" type="button" class="px-6 py-3.5 rounded-xl bg-terracotta hover:bg-amber-600 text-white font-heading font-extrabold text-base shadow-lg shadow-amber-600/20 flex items-center gap-2.5 transition transform active:scale-95 cursor-pointer">
+              <button id="btn-start-deck" type="button"
+                class="px-6 py-3.5 rounded-xl bg-terracotta hover:bg-amber-600 text-white font-heading font-extrabold text-base shadow-lg shadow-amber-600/20 flex items-center gap-2.5 transition transform active:scale-95 cursor-pointer">
                 <span>Mulai Presentasi</span>
                 <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                   <path d="M5 12h14M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
@@ -198,26 +221,32 @@
 
               <div class="space-y-3.5">
                 <div class="p-4 rounded-xl bg-creamBg border border-slate-200 flex items-start gap-3.5">
-                  <span class="w-8 h-8 rounded-lg bg-terracotta text-white font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">01</span>
+                  <span
+                    class="w-8 h-8 rounded-lg bg-terracotta text-white font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">01</span>
                   <div>
                     <div class="font-bold text-espresso text-base">Identitas Visual Konsisten</div>
-                    <div class="text-sm text-slate-600">Logo, warna, dan font yang sama di kemasan maupun media sosial.</div>
+                    <div class="text-sm text-slate-600">Logo, warna, dan font yang sama di kemasan maupun media sosial.
+                    </div>
                   </div>
                 </div>
 
                 <div class="p-4 rounded-xl bg-creamBg border border-slate-200 flex items-start gap-3.5">
-                  <span class="w-8 h-8 rounded-lg bg-emeraldSage text-white font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">02</span>
+                  <span
+                    class="w-8 h-8 rounded-lg bg-emeraldSage text-white font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">02</span>
                   <div>
                     <div class="font-bold text-espresso text-base">Konten Terarah (Funnel)</div>
-                    <div class="text-sm text-slate-600">Bukan sekadar spam promo, tapi membangun rasa percaya pembeli.</div>
+                    <div class="text-sm text-slate-600">Bukan sekadar spam promo, tapi membangun rasa percaya pembeli.
+                    </div>
                   </div>
                 </div>
 
                 <div class="p-4 rounded-xl bg-creamBg border border-amber-300 flex items-start gap-3.5">
-                  <span class="w-8 h-8 rounded-lg bg-espresso text-white font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">03</span>
+                  <span
+                    class="w-8 h-8 rounded-lg bg-espresso text-white font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">03</span>
                   <div>
                     <div class="font-bold text-espresso text-base">Toko Online Siap Konversi</div>
-                    <div class="text-sm text-slate-600">Foto produk jelas, ulasan asli, dan tombol beli yang mudah diklik.</div>
+                    <div class="text-sm text-slate-600">Foto produk jelas, ulasan asli, dan tombol beli yang mudah
+                      diklik.</div>
                   </div>
                 </div>
               </div>
@@ -234,41 +263,50 @@
       data-notes="Jelaskan 4 tujuan pembelajaran hari ini, lalu tunjukkan 5 modul interaktif di bagian bawah yang dapat langsung diklik untuk melompat ke slide terkait.">
       <div class="max-w-6xl mx-auto space-y-6">
         <div class="border-b border-slate-200 pb-4">
-          <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-terracotta">SLIDE 02 • TUJUAN &amp; PETA MATERI</span>
+          <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-terracotta">SLIDE 02 • TUJUAN &amp;
+            PETA MATERI</span>
           <h2 class="text-2xl sm:text-4xl font-extrabold text-espresso mt-1">Apa yang Akan Kita Pelajari Hari Ini?</h2>
         </div>
 
         <!-- 4 Learning Objectives -->
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div class="editorial-card rounded-2xl p-5 flex items-start gap-4">
-            <span class="w-9 h-9 rounded-xl bg-terracotta text-white font-extrabold text-base flex items-center justify-center shrink-0">1</span>
+            <span
+              class="w-9 h-9 rounded-xl bg-terracotta text-white font-extrabold text-base flex items-center justify-center shrink-0">1</span>
             <div>
               <h3 class="font-bold text-espresso text-lg">Memahami Nilai Ekonomi Visual Branding</h3>
-              <p class="text-sm sm:text-base text-slate-600 mt-1">Mengerti mengapa tampilan rapi membuat produk UMKM lebih dipercaya dan layak dihargai lebih tinggi.</p>
+              <p class="text-sm sm:text-base text-slate-600 mt-1">Mengerti mengapa tampilan rapi membuat produk UMKM
+                lebih dipercaya dan layak dihargai lebih tinggi.</p>
             </div>
           </div>
 
           <div class="editorial-card rounded-2xl p-5 flex items-start gap-4">
-            <span class="w-9 h-9 rounded-xl bg-terracotta text-white font-extrabold text-base flex items-center justify-center shrink-0">2</span>
+            <span
+              class="w-9 h-9 rounded-xl bg-terracotta text-white font-extrabold text-base flex items-center justify-center shrink-0">2</span>
             <div>
               <h3 class="font-bold text-espresso text-lg">Menyusun 4 Pilar Identitas Visual</h3>
-              <p class="text-sm sm:text-base text-slate-600 mt-1">Menerapkan aturan warna 60-30-10, pemilihan 2 jenis huruf, dan gaya foto yang konsisten.</p>
+              <p class="text-sm sm:text-base text-slate-600 mt-1">Menerapkan aturan warna 60-30-10, pemilihan 2 jenis
+                huruf, dan gaya foto yang konsisten.</p>
             </div>
           </div>
 
           <div class="editorial-card rounded-2xl p-5 flex items-start gap-4">
-            <span class="w-9 h-9 rounded-xl bg-emeraldSage text-white font-extrabold text-base flex items-center justify-center shrink-0">3</span>
+            <span
+              class="w-9 h-9 rounded-xl bg-emeraldSage text-white font-extrabold text-base flex items-center justify-center shrink-0">3</span>
             <div>
               <h3 class="font-bold text-espresso text-lg">Merancang Strategi Konten Media Sosial</h3>
-              <p class="text-sm sm:text-base text-slate-600 mt-1">Mengubah penonton baru menjadi pembeli setia lewat alur Awareness, Trust, dan Closing.</p>
+              <p class="text-sm sm:text-base text-slate-600 mt-1">Mengubah penonton baru menjadi pembeli setia lewat
+                alur Awareness, Trust, dan Closing.</p>
             </div>
           </div>
 
           <div class="editorial-card rounded-2xl p-5 flex items-start gap-4">
-            <span class="w-9 h-9 rounded-xl bg-emeraldSage text-white font-extrabold text-base flex items-center justify-center shrink-0">4</span>
+            <span
+              class="w-9 h-9 rounded-xl bg-emeraldSage text-white font-extrabold text-base flex items-center justify-center shrink-0">4</span>
             <div>
               <h3 class="font-bold text-espresso text-lg">Belajar dari 3 Studi Kasus Merek Lokal</h3>
-              <p class="text-sm sm:text-base text-slate-600 mt-1">Membedah strategi visual Kopi Kenangan, HMNS Perfume, dan UMKM kuliner di TikTok/Reels.</p>
+              <p class="text-sm sm:text-base text-slate-600 mt-1">Membedah strategi visual Kopi Kenangan, HMNS Perfume,
+                dan UMKM kuliner di TikTok/Reels.</p>
             </div>
           </div>
         </div>
@@ -276,36 +314,42 @@
         <!-- Interactive 5-Module Roadmap Cards -->
         <div class="editorial-card rounded-2xl p-5 sm:p-6 space-y-4">
           <div class="flex flex-wrap items-center justify-between gap-2">
-            <span class="text-sm font-bold text-emeraldSage uppercase">Peta Materi Interaktif (Klik Kartu untuk Langsung Lompat)</span>
+            <span class="text-sm font-bold text-emeraldSage uppercase">Peta Materi Interaktif (Klik Kartu untuk Langsung
+              Lompat)</span>
             <span class="text-xs sm:text-sm text-slate-600">5 Modul Utama Presentasi</span>
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-5 gap-3">
-            <button type="button" data-jump="3" class="roadmap-jump-card p-4 rounded-xl bg-creamBg hover:bg-amber-50 border border-slate-200 hover:border-terracotta text-left transition flex flex-col justify-between gap-2 cursor-pointer">
+            <button type="button" data-jump="3"
+              class="roadmap-jump-card p-4 rounded-xl bg-creamBg hover:bg-amber-50 border border-slate-200 hover:border-terracotta text-left transition flex flex-col justify-between gap-2 cursor-pointer">
               <span class="text-xs font-bold text-terracotta">MODUL 1 • SLIDE 3</span>
               <div class="font-bold text-espresso text-sm sm:text-base">Pentingnya Visual Branding</div>
               <span class="text-xs text-slate-600 font-semibold">Buka Slide →</span>
             </button>
 
-            <button type="button" data-jump="4" class="roadmap-jump-card p-4 rounded-xl bg-creamBg hover:bg-amber-50 border border-slate-200 hover:border-terracotta text-left transition flex flex-col justify-between gap-2 cursor-pointer">
+            <button type="button" data-jump="4"
+              class="roadmap-jump-card p-4 rounded-xl bg-creamBg hover:bg-amber-50 border border-slate-200 hover:border-terracotta text-left transition flex flex-col justify-between gap-2 cursor-pointer">
               <span class="text-xs font-bold text-terracotta">MODUL 2 • SLIDE 4–6</span>
               <div class="font-bold text-espresso text-sm sm:text-base">4 Pilar, Warna &amp; Makeover</div>
               <span class="text-xs text-slate-600 font-semibold">Buka Slide →</span>
             </button>
 
-            <button type="button" data-jump="7" class="roadmap-jump-card p-4 rounded-xl bg-creamBg hover:bg-emerald-50 border border-slate-200 hover:border-emeraldSage text-left transition flex flex-col justify-between gap-2 cursor-pointer">
+            <button type="button" data-jump="7"
+              class="roadmap-jump-card p-4 rounded-xl bg-creamBg hover:bg-emerald-50 border border-slate-200 hover:border-emeraldSage text-left transition flex flex-col justify-between gap-2 cursor-pointer">
               <span class="text-xs font-bold text-emeraldSage">MODUL 3 • SLIDE 7–8</span>
               <div class="font-bold text-espresso text-sm sm:text-base">Funnel &amp; Target Audiens</div>
               <span class="text-xs text-slate-600 font-semibold">Buka Slide →</span>
             </button>
 
-            <button type="button" data-jump="9" class="roadmap-jump-card p-4 rounded-xl bg-creamBg hover:bg-emerald-50 border border-slate-200 hover:border-emeraldSage text-left transition flex flex-col justify-between gap-2 cursor-pointer">
+            <button type="button" data-jump="9"
+              class="roadmap-jump-card p-4 rounded-xl bg-creamBg hover:bg-emerald-50 border border-slate-200 hover:border-emeraldSage text-left transition flex flex-col justify-between gap-2 cursor-pointer">
               <span class="text-xs font-bold text-emeraldSage">MODUL 4 • SLIDE 9–12</span>
               <div class="font-bold text-espresso text-sm sm:text-base">Toko Online &amp; 3 Studi Kasus</div>
               <span class="text-xs text-slate-600 font-semibold">Buka Slide →</span>
             </button>
 
-            <button type="button" data-jump="13" class="roadmap-jump-card p-4 rounded-xl bg-creamBg hover:bg-amber-50 border border-slate-200 hover:border-terracotta text-left transition flex flex-col justify-between gap-2 cursor-pointer">
+            <button type="button" data-jump="13"
+              class="roadmap-jump-card p-4 rounded-xl bg-creamBg hover:bg-amber-50 border border-slate-200 hover:border-terracotta text-left transition flex flex-col justify-between gap-2 cursor-pointer">
               <span class="text-xs font-bold text-terracotta">MODUL 5 • SLIDE 13–14</span>
               <div class="font-bold text-espresso text-sm sm:text-base">Kuis &amp; Kesimpulan</div>
               <span class="text-xs text-slate-600 font-semibold">Buka Slide →</span>
@@ -318,52 +362,63 @@
     <!-- *******************************************************************
          SLIDE 3: KENAPA VISUAL BRANDING PENTING UNTUK UMKM?
          ******************************************************************* -->
-    <section class="slide" data-slide="3" data-title="Kenapa Visual Branding Penting untuk UMKM?" data-era="Modul 1 • Fondasi"
+    <section class="slide" data-slide="3" data-title="Kenapa Visual Branding Penting untuk UMKM?"
+      data-era="Modul 1 • Fondasi"
       data-notes="Tekankan bahwa di internet pembeli tidak bisa mencium aroma makanan atau menyentuh bahan baju—mereka menilai kualitas sepenuhnya dari mata.">
       <div class="max-w-6xl mx-auto space-y-5">
         <div>
-          <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-terracotta">SLIDE 03 • FONDASI BISNIS</span>
-          <h2 class="text-2xl sm:text-4xl font-extrabold text-espresso mt-1">Kenapa Visual Branding Penting untuk UMKM?</h2>
+          <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-terracotta">SLIDE 03 • FONDASI
+            BISNIS</span>
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-espresso mt-1">Kenapa Visual Branding Penting untuk UMKM?
+          </h2>
         </div>
 
         <!-- Intinya Box -->
         <div class="intinya-box rounded-xl p-4 sm:p-5">
           <p class="text-base sm:text-lg text-espresso font-medium">
-            <strong class="text-terracotta font-extrabold">Intinya:</strong> Di dunia digital, pembeli tidak bisa menyentuh atau mencicipi produk secara langsung. <strong>Tampilan visual adalah "jabat tangan pertama"</strong> yang menentukan apakah calon pembeli percaya atau langsung scroll lewat.
+            <strong class="text-terracotta font-extrabold">Intinya:</strong> Di dunia digital, pembeli tidak bisa
+            menyentuh atau mencicipi produk secara langsung. <strong>Tampilan visual adalah "jabat tangan
+              pertama"</strong> yang menentukan apakah calon pembeli percaya atau langsung scroll lewat.
           </p>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
           <!-- Card 1 -->
           <div class="editorial-card rounded-2xl p-6 space-y-3 border-t-4 border-t-terracotta">
-            <div class="w-12 h-12 rounded-xl bg-amber-100 text-terracotta flex items-center justify-center font-heading font-extrabold text-xl">
+            <div
+              class="w-12 h-12 rounded-xl bg-amber-100 text-terracotta flex items-center justify-center font-heading font-extrabold text-xl">
               &lt; 3 dtk
             </div>
             <h3 class="font-bold text-espresso text-xl">Kesan Pertama dalam Hitungan Detik</h3>
             <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-              Otak manusia memproses gambar jauh lebih cepat daripada teks. Foto yang buram atau desain berantakan membuat akun UMKM langsung dianggap kurang meyakinkan.
+              Otak manusia memproses gambar jauh lebih cepat daripada teks. Foto yang buram atau desain berantakan
+              membuat akun UMKM langsung dianggap kurang meyakinkan.
             </p>
           </div>
 
           <!-- Card 2 -->
           <div class="editorial-card rounded-2xl p-6 space-y-3 border-t-4 border-t-emeraldSage">
-            <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emeraldSage flex items-center justify-center font-heading font-extrabold text-xl">
+            <div
+              class="w-12 h-12 rounded-xl bg-emerald-100 text-emeraldSage flex items-center justify-center font-heading font-extrabold text-xl">
               Rp ↑
             </div>
             <h3 class="font-bold text-espresso text-xl">Menaikkan Nilai Jual (Perceived Value)</h3>
             <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-              Dua kopi atau keripik dengan rasa yang sama bisa memiliki harga jual berbeda. Kemasan rapi dan identitas merek yang jelas membuat pembeli rela membayar lebih tanpa ragu.
+              Dua kopi atau keripik dengan rasa yang sama bisa memiliki harga jual berbeda. Kemasan rapi dan identitas
+              merek yang jelas membuat pembeli rela membayar lebih tanpa ragu.
             </p>
           </div>
 
           <!-- Card 3 -->
           <div class="editorial-card rounded-2xl p-6 space-y-3 border-t-4 border-t-espresso">
-            <div class="w-12 h-12 rounded-xl bg-slate-200 text-espresso flex items-center justify-center font-heading font-extrabold text-xl">
+            <div
+              class="w-12 h-12 rounded-xl bg-slate-200 text-espresso flex items-center justify-center font-heading font-extrabold text-xl">
               ★
             </div>
             <h3 class="font-bold text-espresso text-xl">Produk Bagus Kalah Jika Asal Kemas</h3>
             <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-              Banyak UMKM memiliki kualitas rasa atau jahitan luar biasa, namun kalah bersaing dengan kompetitor baru karena tampilan media sosialnya tidak terawat dan sulit diingat.
+              Banyak UMKM memiliki kualitas rasa atau jahitan luar biasa, namun kalah bersaing dengan kompetitor baru
+              karena tampilan media sosialnya tidak terawat dan sulit diingat.
             </p>
           </div>
         </div>
@@ -373,36 +428,43 @@
     <!-- *******************************************************************
          SLIDE 4: 4 PILAR IDENTITAS VISUAL MEREK (INTERACTIVE PILLAR CARDS)
          ******************************************************************* -->
-    <section class="slide" data-slide="4" data-title="4 Pilar Identitas Visual Merek" data-era="Modul 2 • Identitas Visual"
+    <section class="slide" data-slide="4" data-title="4 Pilar Identitas Visual Merek"
+      data-era="Modul 2 • Identitas Visual"
       data-notes="Klik setiap pilar (Logo, Palet Warna 60-30-10, Tipografi, Gaya Foto) untuk menampilkan contoh penerapannya pada usaha UMKM sehari-hari.">
       <div class="max-w-6xl mx-auto space-y-5">
         <div>
-          <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-terracotta">SLIDE 04 • IDENTITAS VISUAL</span>
+          <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-terracotta">SLIDE 04 • IDENTITAS
+            VISUAL</span>
           <h2 class="text-2xl sm:text-4xl font-extrabold text-espresso mt-1">4 Pilar Identitas Visual Merek UMKM</h2>
-          <p class="text-sm sm:text-base text-slate-600 mt-1">Klik salah satu dari 4 kartu pilar di bawah untuk melihat contoh penerapan praktisnya.</p>
+          <p class="text-sm sm:text-base text-slate-600 mt-1">Klik salah satu dari 4 kartu pilar di bawah untuk melihat
+            contoh penerapan praktisnya.</p>
         </div>
 
         <!-- 4 Clickable Pillar Cards -->
         <div class="grid grid-cols-2 lg:grid-cols-4 gap-3.5" id="pillars-grid">
-          <button type="button" data-pillar="0" class="pillar-card p-4 sm:p-5 rounded-2xl bg-terracotta text-white text-left shadow-md transition flex flex-col justify-between gap-2 cursor-pointer">
+          <button type="button" data-pillar="0"
+            class="pillar-card p-4 sm:p-5 rounded-2xl bg-terracotta text-white text-left shadow-md transition flex flex-col justify-between gap-2 cursor-pointer">
             <span class="text-xs font-bold uppercase opacity-90">PILAR 01</span>
             <div class="font-heading font-extrabold text-lg sm:text-xl">Logo Sederhana</div>
             <span class="text-xs opacity-90">Mudah diingat &amp; terbaca kecil</span>
           </button>
 
-          <button type="button" data-pillar="1" class="pillar-card p-4 sm:p-5 rounded-2xl bg-white hover:bg-amber-50 border border-slate-200 text-espresso text-left transition flex flex-col justify-between gap-2 cursor-pointer">
+          <button type="button" data-pillar="1"
+            class="pillar-card p-4 sm:p-5 rounded-2xl bg-white hover:bg-amber-50 border border-slate-200 text-espresso text-left transition flex flex-col justify-between gap-2 cursor-pointer">
             <span class="text-xs font-bold uppercase text-terracotta">PILAR 02</span>
             <div class="font-heading font-extrabold text-lg sm:text-xl">Palet 60-30-10</div>
             <span class="text-xs text-slate-600">Komposisi warna harmonis</span>
           </button>
 
-          <button type="button" data-pillar="2" class="pillar-card p-4 sm:p-5 rounded-2xl bg-white hover:bg-amber-50 border border-slate-200 text-espresso text-left transition flex flex-col justify-between gap-2 cursor-pointer">
+          <button type="button" data-pillar="2"
+            class="pillar-card p-4 sm:p-5 rounded-2xl bg-white hover:bg-amber-50 border border-slate-200 text-espresso text-left transition flex flex-col justify-between gap-2 cursor-pointer">
             <span class="text-xs font-bold uppercase text-emeraldSage">PILAR 03</span>
             <div class="font-heading font-extrabold text-lg sm:text-xl">Tipografi (Maks 2)</div>
             <span class="text-xs text-slate-600">1 font judul + 1 font isi</span>
           </button>
 
-          <button type="button" data-pillar="3" class="pillar-card p-4 sm:p-5 rounded-2xl bg-white hover:bg-amber-50 border border-slate-200 text-espresso text-left transition flex flex-col justify-between gap-2 cursor-pointer">
+          <button type="button" data-pillar="3"
+            class="pillar-card p-4 sm:p-5 rounded-2xl bg-white hover:bg-amber-50 border border-slate-200 text-espresso text-left transition flex flex-col justify-between gap-2 cursor-pointer">
             <span class="text-xs font-bold uppercase text-emeraldSage">PILAR 04</span>
             <div class="font-heading font-extrabold text-lg sm:text-xl">Gaya Foto &amp; Grafis</div>
             <span class="text-xs text-slate-600">Pencahayaan &amp; tone seragam</span>
@@ -410,23 +472,27 @@
         </div>
 
         <!-- Dynamic Detail Display Panel -->
-        <div class="editorial-card rounded-2xl p-6 sm:p-7 border-l-4 border-l-terracotta grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+        <div
+          class="editorial-card rounded-2xl p-6 sm:p-7 border-l-4 border-l-terracotta grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
           <div class="lg:col-span-7 space-y-2.5">
-            <span id="pillar-detail-badge" class="inline-block px-3 py-1 rounded-lg bg-amber-100 text-terracotta text-xs font-bold uppercase">
+            <span id="pillar-detail-badge"
+              class="inline-block px-3 py-1 rounded-lg bg-amber-100 text-terracotta text-xs font-bold uppercase">
               PILAR 01 • LOGO MEREK
             </span>
             <h3 id="pillar-detail-title" class="text-xl sm:text-2xl font-extrabold text-espresso">
               Logo yang Jelas, Bukan Lukisan Rumit
             </h3>
             <p id="pillar-detail-desc" class="text-sm sm:text-base text-slate-700 leading-relaxed">
-              Logo UMKM harus tetap terbaca jelas saat dijadikan foto profil Instagram yang bulat dan kecil (ukuran 110×110 piksel) maupun saat dicetak hitam-putih pada stiker kemasan atau struk kasir.
+              Logo UMKM harus tetap terbaca jelas saat dijadikan foto profil Instagram yang bulat dan kecil (ukuran
+              110×110 piksel) maupun saat dicetak hitam-putih pada stiker kemasan atau struk kasir.
             </p>
           </div>
 
           <div class="lg:col-span-5 p-4 sm:p-5 rounded-xl bg-creamBg border border-slate-200 space-y-2">
             <div class="text-xs font-bold uppercase text-emeraldSage">Contoh Praktis UMKM:</div>
             <p id="pillar-detail-example" class="text-sm sm:text-base text-espresso font-medium leading-relaxed">
-              Daripada menggambar 5 objek sekaligus dalam satu logo kedai roti, gunakan ikon 1 gandum sederhana + nama merek dengan huruf tebal yang mudah dibaca dari jarak 3 meter.
+              Daripada menggambar 5 objek sekaligus dalam satu logo kedai roti, gunakan ikon 1 gandum sederhana + nama
+              merek dengan huruf tebal yang mudah dibaca dari jarak 3 meter.
             </p>
           </div>
         </div>
@@ -436,12 +502,15 @@
     <!-- *******************************************************************
          SLIDE 5: PSIKOLOGI WARNA & TIPOGRAFI + LIVE STOREFRONT PREVIEW
          ******************************************************************* -->
-    <section class="slide" data-slide="5" data-title="Psikologi Warna & Tipografi dalam Bisnis" data-era="Modul 2 • Warna & Font"
+    <section class="slide" data-slide="5" data-title="Psikologi Warna & Tipografi dalam Bisnis"
+      data-era="Modul 2 • Warna & Font"
       data-notes="Gunakan tombol Uji Warna & Gaya Merek di sebelah kanan untuk memperlihatkan bagaimana perubahan warna dan font langsung mengubah kesan suatu toko online.">
       <div class="max-w-6xl mx-auto space-y-5">
         <div>
-          <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-terracotta">SLIDE 05 • PSIKOLOGI DESAIN</span>
-          <h2 class="text-2xl sm:text-4xl font-extrabold text-espresso mt-1">Psikologi Warna &amp; Tipografi dalam Bisnis</h2>
+          <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-terracotta">SLIDE 05 • PSIKOLOGI
+            DESAIN</span>
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-espresso mt-1">Psikologi Warna &amp; Tipografi dalam
+            Bisnis</h2>
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
@@ -452,17 +521,20 @@
             <div class="space-y-3 text-sm sm:text-base">
               <div class="p-3.5 rounded-xl bg-creamBg border border-slate-200">
                 <strong class="text-terracotta block">Kuliner &amp; Kopi (Hangat &amp; Menggugah Selera)</strong>
-                <span class="text-slate-600">Warna oranye, cokelat, merah hangat, dan krem dipadukan huruf tebal yang ramah.</span>
+                <span class="text-slate-600">Warna oranye, cokelat, merah hangat, dan krem dipadukan huruf tebal yang
+                  ramah.</span>
               </div>
 
               <div class="p-3.5 rounded-xl bg-creamBg border border-slate-200">
                 <strong class="text-emeraldSage block">Herbal, Skincare &amp; Organik (Segar &amp; Alami)</strong>
-                <span class="text-slate-600">Warna hijau sage, putih bersih, dan biru lembut dengan tipografi yang lapang dan bersih.</span>
+                <span class="text-slate-600">Warna hijau sage, putih bersih, dan biru lembut dengan tipografi yang
+                  lapang dan bersih.</span>
               </div>
 
               <div class="p-3.5 rounded-xl bg-creamBg border border-slate-200">
                 <strong class="text-espresso block">Fashion &amp; Parfum (Elegan &amp; Premium)</strong>
-                <span class="text-slate-600">Warna hitam arang, emas lembut, atau beige dengan huruf serif/sans-serif yang ramping.</span>
+                <span class="text-slate-600">Warna hitam arang, emas lembut, atau beige dengan huruf serif/sans-serif
+                  yang ramping.</span>
               </div>
             </div>
           </div>
@@ -478,25 +550,32 @@
 
               <!-- 4 Mood Buttons -->
               <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 pt-1" role="group" aria-label="Pilih karakter merek">
-                <button type="button" data-mood="warm" class="mood-btn px-3 py-2 rounded-xl text-xs font-bold bg-terracotta text-white transition cursor-pointer">
+                <button type="button" data-mood="warm"
+                  class="mood-btn px-3 py-2 rounded-xl text-xs font-bold bg-terracotta text-white transition cursor-pointer">
                   Hangat &amp; Ramah
                 </button>
-                <button type="button" data-mood="elegant" class="mood-btn px-3 py-2 rounded-xl text-xs font-bold bg-creamBg text-espresso border border-slate-300 hover:bg-slate-200/60 transition cursor-pointer">
+                <button type="button" data-mood="elegant"
+                  class="mood-btn px-3 py-2 rounded-xl text-xs font-bold bg-creamBg text-espresso border border-slate-300 hover:bg-slate-200/60 transition cursor-pointer">
                   Elegan &amp; Premium
                 </button>
-                <button type="button" data-mood="fresh" class="mood-btn px-3 py-2 rounded-xl text-xs font-bold bg-creamBg text-espresso border border-slate-300 hover:bg-slate-200/60 transition cursor-pointer">
+                <button type="button" data-mood="fresh"
+                  class="mood-btn px-3 py-2 rounded-xl text-xs font-bold bg-creamBg text-espresso border border-slate-300 hover:bg-slate-200/60 transition cursor-pointer">
                   Segar &amp; Sehat
                 </button>
-                <button type="button" data-mood="energetic" class="mood-btn px-3 py-2 rounded-xl text-xs font-bold bg-creamBg text-espresso border border-slate-300 hover:bg-slate-200/60 transition cursor-pointer">
+                <button type="button" data-mood="energetic"
+                  class="mood-btn px-3 py-2 rounded-xl text-xs font-bold bg-creamBg text-espresso border border-slate-300 hover:bg-slate-200/60 transition cursor-pointer">
                   Energik &amp; Promo
                 </button>
               </div>
             </div>
 
             <!-- Live Updating Storefront Banner -->
-            <div id="storefront-banner" class="rounded-2xl p-6 transition-all duration-300 border-2 flex flex-col justify-between gap-4" style="background-color: #FFFBEB; border-color: #D97706; color: #1E293B;">
+            <div id="storefront-banner"
+              class="rounded-2xl p-6 transition-all duration-300 border-2 flex flex-col justify-between gap-4"
+              style="background-color: #FFFBEB; border-color: #D97706; color: #1E293B;">
               <div class="flex items-center justify-between gap-2">
-                <span id="store-tag" class="px-3 py-1 rounded-full text-xs font-bold uppercase" style="background-color: #FEF3C7; color: #B45309;">
+                <span id="store-tag" class="px-3 py-1 rounded-full text-xs font-bold uppercase"
+                  style="background-color: #FEF3C7; color: #B45309;">
                   KEDAI ROTI &amp; KOPI LOKAL
                 </span>
                 <span id="store-font-info" class="text-xs font-semibold opacity-80">Font: Bulat &amp; Bersahabat</span>
@@ -512,7 +591,8 @@
               </div>
 
               <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
-                <span id="store-cta" class="px-5 py-2.5 rounded-xl font-bold text-sm text-white shadow-sm" style="background-color: #D97706;">
+                <span id="store-cta" class="px-5 py-2.5 rounded-xl font-bold text-sm text-white shadow-sm"
+                  style="background-color: #D97706;">
                   Pesan Paket Sarapan →
                 </span>
                 <span id="store-psychology" class="text-xs font-semibold">
@@ -528,21 +608,26 @@
     <!-- *******************************************************************
          SLIDE 6: INTERAKTIF #1 — BRAND MAKEOVER: SEBELUM VS SESUDAH
          ******************************************************************* -->
-    <section class="slide" data-slide="6" data-title="Interaktif #1: Brand Makeover (Sebelum vs Sesudah)" data-era="Interaktif #1"
+    <section class="slide" data-slide="6" data-title="Interaktif #1: Brand Makeover (Sebelum vs Sesudah)"
+      data-era="Interaktif #1"
       data-notes="Klik sakelar Sebelum vs Sesudah, lalu klik 3 titik hotspot untuk menunjukkan perubahan konkret yang membuat poster promo UMKM jauh lebih dipercaya.">
       <div class="max-w-6xl mx-auto space-y-5">
         <div class="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-terracotta">SLIDE 06 • INTERAKTIF #1</span>
+            <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-terracotta">SLIDE 06 • INTERAKTIF
+              #1</span>
             <h2 class="text-2xl sm:text-4xl font-extrabold text-espresso mt-1">Brand Makeover: Sebelum vs Sesudah</h2>
           </div>
 
           <!-- Toggle Switcher -->
-          <div class="inline-flex rounded-xl bg-white p-1 border border-slate-300 shadow-sm" role="group" aria-label="Bandingkan desain sebelum dan sesudah">
-            <button id="btn-makeover-before" type="button" class="px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-rose-600 text-white transition cursor-pointer">
+          <div class="inline-flex rounded-xl bg-white p-1 border border-slate-300 shadow-sm" role="group"
+            aria-label="Bandingkan desain sebelum dan sesudah">
+            <button id="btn-makeover-before" type="button"
+              class="px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-rose-600 text-white transition cursor-pointer">
               Sebelum (Asal Posting)
             </button>
-            <button id="btn-makeover-after" type="button" class="px-4 py-2 rounded-lg text-xs sm:text-sm font-bold text-espresso hover:bg-slate-100 transition cursor-pointer">
+            <button id="btn-makeover-after" type="button"
+              class="px-4 py-2 rounded-lg text-xs sm:text-sm font-bold text-espresso hover:bg-slate-100 transition cursor-pointer">
               Sesudah (Tertata &amp; Persuasif)
             </button>
           </div>
@@ -552,10 +637,14 @@
           <!-- Left: Simulated Promo Post Preview -->
           <div class="lg:col-span-6 flex items-center justify-center">
             <!-- BEFORE STATE CARD -->
-            <div id="makeover-card-before" class="w-full max-w-md rounded-2xl p-5 border-4 border-dashed border-red-500 bg-yellow-300 text-red-700 shadow-lg space-y-3 relative">
+            <div id="makeover-card-before"
+              class="w-full max-w-md rounded-2xl p-5 border-4 border-dashed border-red-500 bg-yellow-300 text-red-700 shadow-lg space-y-3 relative">
               <div class="flex items-center justify-between">
-                <span class="bg-red-600 text-yellow-200 font-extrabold text-xs px-2 py-1 uppercase">PROMO GILA-GILAAN!!!</span>
-                <button type="button" data-hotspot="0" class="hotspot-btn w-8 h-8 rounded-full bg-espresso text-white font-extrabold text-sm shadow-md hover:scale-110 transition cursor-pointer" title="Klik untuk analisis titik 1">
+                <span class="bg-red-600 text-yellow-200 font-extrabold text-xs px-2 py-1 uppercase">PROMO
+                  GILA-GILAAN!!!</span>
+                <button type="button" data-hotspot="0"
+                  class="hotspot-btn w-8 h-8 rounded-full bg-espresso text-white font-extrabold text-sm shadow-md hover:scale-110 transition cursor-pointer"
+                  title="Klik untuk analisis titik 1">
                   1
                 </button>
               </div>
@@ -567,26 +656,33 @@
 
               <div class="flex items-center justify-between bg-orange-400 p-3 text-white font-extrabold">
                 <span class="text-sm">HARGA RP 15.000 BELI 2 GRATIS 1 BURUAN ORDER SEKARANG WA 0812XXXX</span>
-                <button type="button" data-hotspot="1" class="hotspot-btn w-8 h-8 rounded-full bg-espresso text-white font-extrabold text-sm shadow-md shrink-0 ml-2 hover:scale-110 transition cursor-pointer" title="Klik untuk analisis titik 2">
+                <button type="button" data-hotspot="1"
+                  class="hotspot-btn w-8 h-8 rounded-full bg-espresso text-white font-extrabold text-sm shadow-md shrink-0 ml-2 hover:scale-110 transition cursor-pointer"
+                  title="Klik untuk analisis titik 2">
                   2
                 </button>
               </div>
 
               <div class="flex items-center justify-between text-xs font-bold text-purple-900">
                 <span>*Syarat ketentuan berlaku stok terbatas buruan!!!</span>
-                <button type="button" data-hotspot="2" class="hotspot-btn w-8 h-8 rounded-full bg-espresso text-white font-extrabold text-sm shadow-md hover:scale-110 transition cursor-pointer" title="Klik untuk analisis titik 3">
+                <button type="button" data-hotspot="2"
+                  class="hotspot-btn w-8 h-8 rounded-full bg-espresso text-white font-extrabold text-sm shadow-md hover:scale-110 transition cursor-pointer"
+                  title="Klik untuk analisis titik 3">
                   3
                 </button>
               </div>
             </div>
 
             <!-- AFTER STATE CARD (Hidden initially) -->
-            <div id="makeover-card-after" class="hidden w-full max-w-md rounded-2xl p-6 bg-white border border-slate-200 shadow-xl space-y-4 relative">
+            <div id="makeover-card-after"
+              class="hidden w-full max-w-md rounded-2xl p-6 bg-white border border-slate-200 shadow-xl space-y-4 relative">
               <div class="flex items-center justify-between">
                 <span class="px-3 py-1 rounded-full bg-emerald-100 text-emeraldSage font-bold text-xs uppercase">
                   KRIPIK PISANG LUMER • CAMILAN LOKAL
                 </span>
-                <button type="button" data-hotspot="0" class="hotspot-btn w-8 h-8 rounded-full bg-terracotta text-white font-extrabold text-sm shadow-md hover:scale-110 transition cursor-pointer" title="Klik untuk analisis titik 1">
+                <button type="button" data-hotspot="0"
+                  class="hotspot-btn w-8 h-8 rounded-full bg-terracotta text-white font-extrabold text-sm shadow-md hover:scale-110 transition cursor-pointer"
+                  title="Klik untuk analisis titik 1">
                   1
                 </button>
               </div>
@@ -603,9 +699,12 @@
               <div class="flex items-center justify-between p-4 rounded-xl bg-amber-50 border border-amber-300">
                 <div>
                   <span class="text-xs font-semibold text-slate-600 block">Paket Hemat Mahasiswa</span>
-                  <span class="font-heading font-extrabold text-xl text-terracotta">Rp 15.000 <span class="text-xs font-semibold text-emeraldSage">(Beli 2 Gratis 1)</span></span>
+                  <span class="font-heading font-extrabold text-xl text-terracotta">Rp 15.000 <span
+                      class="text-xs font-semibold text-emeraldSage">(Beli 2 Gratis 1)</span></span>
                 </div>
-                <button type="button" data-hotspot="1" class="hotspot-btn w-8 h-8 rounded-full bg-terracotta text-white font-extrabold text-sm shadow-md hover:scale-110 transition cursor-pointer" title="Klik untuk analisis titik 2">
+                <button type="button" data-hotspot="1"
+                  class="hotspot-btn w-8 h-8 rounded-full bg-terracotta text-white font-extrabold text-sm shadow-md hover:scale-110 transition cursor-pointer"
+                  title="Klik untuk analisis titik 2">
                   2
                 </button>
               </div>
@@ -614,7 +713,9 @@
                 <span class="px-4 py-2 rounded-xl bg-emeraldSage text-white font-bold text-sm">
                   Pesan via WhatsApp / Shopee
                 </span>
-                <button type="button" data-hotspot="2" class="hotspot-btn w-8 h-8 rounded-full bg-terracotta text-white font-extrabold text-sm shadow-md hover:scale-110 transition cursor-pointer" title="Klik untuk analisis titik 3">
+                <button type="button" data-hotspot="2"
+                  class="hotspot-btn w-8 h-8 rounded-full bg-terracotta text-white font-extrabold text-sm shadow-md hover:scale-110 transition cursor-pointer"
+                  title="Klik untuk analisis titik 3">
                   3
                 </button>
               </div>
@@ -630,13 +731,16 @@
               </div>
 
               <div class="flex gap-2">
-                <button type="button" data-hotspot="0" class="hotspot-tab px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-terracotta text-white cursor-pointer">
+                <button type="button" data-hotspot="0"
+                  class="hotspot-tab px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-terracotta text-white cursor-pointer">
                   Titik 1: Warna &amp; Kontras
                 </button>
-                <button type="button" data-hotspot="1" class="hotspot-tab px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-creamBg text-espresso border border-slate-300 cursor-pointer">
+                <button type="button" data-hotspot="1"
+                  class="hotspot-tab px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-creamBg text-espresso border border-slate-300 cursor-pointer">
                   Titik 2: Hierarki Teks
                 </button>
-                <button type="button" data-hotspot="2" class="hotspot-tab px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-creamBg text-espresso border border-slate-300 cursor-pointer">
+                <button type="button" data-hotspot="2"
+                  class="hotspot-tab px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-creamBg text-espresso border border-slate-300 cursor-pointer">
                   Titik 3: Tombol Aksi
                 </button>
               </div>
@@ -646,16 +750,19 @@
                   1. Kontras Warna &amp; Ruang Napas (Whitespace)
                 </h4>
                 <p id="hotspot-before-text" class="text-sm text-rose-700 font-medium">
-                  <strong>Masalah Sebelum:</strong> Tabrakan warna neon (kuning-hijau-merah-biru) membuat mata lelah dan terkesan murahan.
+                  <strong>Masalah Sebelum:</strong> Tabrakan warna neon (kuning-hijau-merah-biru) membuat mata lelah dan
+                  terkesan murahan.
                 </p>
                 <p id="hotspot-after-text" class="text-sm sm:text-base text-emerald-800 font-medium">
-                  <strong>Solusi Sesudah:</strong> Menggunakan latar krem bersih dengan 2 warna merek utama (Terracotta &amp; Sage) sehingga produk terlihat higienis dan terpercaya.
+                  <strong>Solusi Sesudah:</strong> Menggunakan latar krem bersih dengan 2 warna merek utama (Terracotta
+                  &amp; Sage) sehingga produk terlihat higienis dan terpercaya.
                 </p>
               </div>
             </div>
 
             <div class="text-xs sm:text-sm text-slate-600 bg-amber-50/70 p-3.5 rounded-xl border border-amber-200">
-              <strong>Pelajaran Utama:</strong> Desain yang baik tidak memaksa semua info berteriak bersamaan, melainkan memandu mata pembaca dari judul → harga → tombol pesan.
+              <strong>Pelajaran Utama:</strong> Desain yang baik tidak memaksa semua info berteriak bersamaan, melainkan
+              memandu mata pembaca dari judul → harga → tombol pesan.
             </div>
           </div>
         </div>
@@ -665,59 +772,72 @@
     <!-- *******************************************************************
          SLIDE 7: FUNNEL KONTEN MEDIA SOSIAL UMKM (AWARENESS -> TRUST -> CLOSING)
          ******************************************************************* -->
-    <section class="slide" data-slide="7" data-title="Funnel Konten Media Sosial UMKM (Awareness → Trust → Closing)" data-era="Modul 3 • Strategi Konten"
+    <section class="slide" data-slide="7" data-title="Funnel Konten Media Sosial UMKM (Awareness → Trust → Closing)"
+      data-era="Modul 3 • Strategi Konten"
       data-notes="Jelaskan bahwa kesalahan terbesar akun bisnis UMKM adalah memposting katalog harga terus-menerus. Gunakan 3 tahap funnel agar audiens kenal, percaya, lalu membeli.">
       <div class="max-w-6xl mx-auto space-y-5">
         <div>
-          <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-emeraldSage">SLIDE 07 • STRATEGI KONTEN</span>
+          <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-emeraldSage">SLIDE 07 • STRATEGI
+            KONTEN</span>
           <h2 class="text-2xl sm:text-4xl font-extrabold text-espresso mt-1">Funnel Konten Media Sosial UMKM</h2>
         </div>
 
         <!-- Intinya Box -->
         <div class="intinya-box rounded-xl p-4 sm:p-5">
           <p class="text-base sm:text-lg text-espresso font-medium">
-            <strong class="text-terracotta font-extrabold">Intinya:</strong> Jangan langsung memaksa orang asing membeli. Ajak mereka mengenal produk dulu (<strong>Awareness</strong>), bangun rasa percaya (<strong>Trust</strong>), baru tawarkan promo untuk membeli (<strong>Closing</strong>).
+            <strong class="text-terracotta font-extrabold">Intinya:</strong> Jangan langsung memaksa orang asing
+            membeli. Ajak mereka mengenal produk dulu (<strong>Awareness</strong>), bangun rasa percaya
+            (<strong>Trust</strong>), baru tawarkan promo untuk membeli (<strong>Closing</strong>).
           </p>
         </div>
 
         <!-- 3-Stage Funnel Cards -->
         <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
           <!-- Stage 1: Awareness -->
-          <div class="editorial-card rounded-2xl p-6 space-y-3 border-t-4 border-t-terracotta flex flex-col justify-between">
+          <div
+            class="editorial-card rounded-2xl p-6 space-y-3 border-t-4 border-t-terracotta flex flex-col justify-between">
             <div class="space-y-2.5">
               <div class="flex items-center justify-between">
-                <span class="px-3 py-1 rounded-lg bg-amber-100 text-terracotta font-bold text-xs">TAHAP 1 • AWARENESS</span>
+                <span class="px-3 py-1 rounded-lg bg-amber-100 text-terracotta font-bold text-xs">TAHAP 1 •
+                  AWARENESS</span>
                 <span class="text-xs font-bold text-slate-500">Menarik Perhatian</span>
               </div>
               <h3 class="font-extrabold text-espresso text-xl">Video Pendek (Reels / TikTok)</h3>
               <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-                Konten ringan 15–30 detik yang memancing rasa penasaran dalam 3 detik pertama agar menjangkau calon pembeli baru.
+                Konten ringan 15–30 detik yang memancing rasa penasaran dalam 3 detik pertama agar menjangkau calon
+                pembeli baru.
               </p>
             </div>
             <div class="p-3.5 rounded-xl bg-creamBg border border-slate-200 text-xs sm:text-sm text-espresso">
-              <strong>Contoh Ide:</strong> Video proses menuang saus cokelat lumer (ASMR) atau cerita lucu di balik buka toko pagi hari.
+              <strong>Contoh Ide:</strong> Video proses menuang saus cokelat lumer (ASMR) atau cerita lucu di balik buka
+              toko pagi hari.
             </div>
           </div>
 
           <!-- Stage 2: Trust -->
-          <div class="editorial-card rounded-2xl p-6 space-y-3 border-t-4 border-t-emeraldSage flex flex-col justify-between">
+          <div
+            class="editorial-card rounded-2xl p-6 space-y-3 border-t-4 border-t-emeraldSage flex flex-col justify-between">
             <div class="space-y-2.5">
               <div class="flex items-center justify-between">
-                <span class="px-3 py-1 rounded-lg bg-emerald-100 text-emeraldSage font-bold text-xs">TAHAP 2 • TRUST</span>
+                <span class="px-3 py-1 rounded-lg bg-emerald-100 text-emeraldSage font-bold text-xs">TAHAP 2 •
+                  TRUST</span>
                 <span class="text-xs font-bold text-slate-500">Membangun Percaya</span>
               </div>
               <h3 class="font-extrabold text-espresso text-xl">Carousel Edukasi &amp; Bukti Nyata</h3>
               <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-                Slide gambar informatif yang menjawab keraguan pembeli soal kualitas bahan, kebersihan, dan kepuasan pelanggan lain.
+                Slide gambar informatif yang menjawab keraguan pembeli soal kualitas bahan, kebersihan, dan kepuasan
+                pelanggan lain.
               </p>
             </div>
             <div class="p-3.5 rounded-xl bg-creamBg border border-slate-200 text-xs sm:text-sm text-espresso">
-              <strong>Contoh Ide:</strong> "3 Cara Menyimpan Keripik Agar Tetap Renyah 2 Minggu" atau tangkapan layar testimoni jujur pembeli.
+              <strong>Contoh Ide:</strong> "3 Cara Menyimpan Keripik Agar Tetap Renyah 2 Minggu" atau tangkapan layar
+              testimoni jujur pembeli.
             </div>
           </div>
 
           <!-- Stage 3: Closing -->
-          <div class="editorial-card rounded-2xl p-6 space-y-3 border-t-4 border-t-espresso flex flex-col justify-between">
+          <div
+            class="editorial-card rounded-2xl p-6 space-y-3 border-t-4 border-t-espresso flex flex-col justify-between">
             <div class="space-y-2.5">
               <div class="flex items-center justify-between">
                 <span class="px-3 py-1 rounded-lg bg-slate-200 text-espresso font-bold text-xs">TAHAP 3 • CLOSING</span>
@@ -729,7 +849,8 @@
               </p>
             </div>
             <div class="p-3.5 rounded-xl bg-creamBg border border-slate-200 text-xs sm:text-sm text-espresso">
-              <strong>Contoh Ide:</strong> "Khusus Jumat Berkah: Paket Bundling 3 Varian Gratis Ongkir — Klik Link di Bio!"
+              <strong>Contoh Ide:</strong> "Khusus Jumat Berkah: Paket Bundling 3 Varian Gratis Ongkir — Klik Link di
+              Bio!"
             </div>
           </div>
         </div>
@@ -739,30 +860,36 @@
     <!-- *******************************************************************
          SLIDE 8: INTERAKTIF #2 — SIMULATOR TARGET AUDIENS UMKM
          ******************************************************************* -->
-    <section class="slide" data-slide="8" data-title="Interaktif #2: Simulator Target Audiens UMKM" data-era="Interaktif #2"
+    <section class="slide" data-slide="8" data-title="Interaktif #2: Simulator Target Audiens UMKM"
+      data-era="Interaktif #2"
       data-notes="Ajak kelas melihat bagaimana satu produk yang sama harus memakai gaya visual, kalimat hook, dan format konten berbeda jika target pembelinya berubah.">
       <div class="max-w-6xl mx-auto space-y-5">
         <div>
-          <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-emeraldSage">SLIDE 08 • INTERAKTIF #2</span>
+          <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-emeraldSage">SLIDE 08 • INTERAKTIF
+            #2</span>
           <h2 class="text-2xl sm:text-4xl font-extrabold text-espresso mt-1">Simulator Target Audiens UMKM</h2>
-          <p class="text-sm sm:text-base text-slate-600 mt-1">Pilih profil calon pembeli di bawah ini untuk melihat rekomendasi strategi visual &amp; kontennya.</p>
+          <p class="text-sm sm:text-base text-slate-600 mt-1">Pilih profil calon pembeli di bawah ini untuk melihat
+            rekomendasi strategi visual &amp; kontennya.</p>
         </div>
 
         <!-- Persona Selector Buttons -->
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5" role="group" aria-label="Pilih target audiens">
-          <button type="button" data-persona="mahasiswa" class="persona-btn p-4 rounded-2xl bg-terracotta text-white text-left shadow-md transition cursor-pointer">
+          <button type="button" data-persona="mahasiswa"
+            class="persona-btn p-4 rounded-2xl bg-terracotta text-white text-left shadow-md transition cursor-pointer">
             <div class="text-xs font-bold uppercase opacity-90">PERSONA 01</div>
             <div class="font-heading font-extrabold text-lg sm:text-xl mt-0.5">Mahasiswa Hemat</div>
             <div class="text-xs opacity-90 mt-0.5">Usia 18–23 th • Cari promo &amp; porsi pas</div>
           </button>
 
-          <button type="button" data-persona="pekerja" class="persona-btn p-4 rounded-2xl bg-white hover:bg-amber-50 border border-slate-200 text-espresso text-left transition cursor-pointer">
+          <button type="button" data-persona="pekerja"
+            class="persona-btn p-4 rounded-2xl bg-white hover:bg-amber-50 border border-slate-200 text-espresso text-left transition cursor-pointer">
             <div class="text-xs font-bold uppercase text-terracotta">PERSONA 02</div>
             <div class="font-heading font-extrabold text-lg sm:text-xl mt-0.5">Pekerja Kantoran Sibuk</div>
             <div class="text-xs text-slate-600 mt-0.5">Usia 24–35 th • Butuh cepat &amp; praktis</div>
           </button>
 
-          <button type="button" data-persona="keluarga" class="persona-btn p-4 rounded-2xl bg-white hover:bg-emerald-50 border border-slate-200 text-espresso text-left transition cursor-pointer">
+          <button type="button" data-persona="keluarga"
+            class="persona-btn p-4 rounded-2xl bg-white hover:bg-emerald-50 border border-slate-200 text-espresso text-left transition cursor-pointer">
             <div class="text-xs font-bold uppercase text-emeraldSage">PERSONA 03</div>
             <div class="font-heading font-extrabold text-lg sm:text-xl mt-0.5">Keluarga Muda</div>
             <div class="text-xs text-slate-600 mt-0.5">Usia 28–42 th • Utamakan higienis &amp; aman</div>
@@ -795,7 +922,8 @@
               "Tanggal tua pengen ngemil enak tapi dompet tipis? Paket Bertiga cuma Rp 10 ribuan per orang!"
             </h3>
             <p id="persona-reason" class="text-sm sm:text-base text-slate-700 leading-relaxed">
-              <strong>Alasan Efektif:</strong> Mahasiswa sangat peka terhadap harga patungan (<em>bundling</em>) dan visual yang kasual serta tidak kaku.
+              <strong>Alasan Efektif:</strong> Mahasiswa sangat peka terhadap harga patungan (<em>bundling</em>) dan
+              visual yang kasual serta tidak kaku.
             </p>
           </div>
         </div>
@@ -805,33 +933,41 @@
     <!-- *******************************************************************
          SLIDE 9: OPTIMASI VISUAL TOKO ONLINE & LANDING PAGE
          ******************************************************************* -->
-    <section class="slide" data-slide="9" data-title="Optimasi Visual Toko Online & Landing Page" data-era="Modul 4 • Konversi Toko"
+    <section class="slide" data-slide="9" data-title="Optimasi Visual Toko Online & Landing Page"
+      data-era="Modul 4 • Konversi Toko"
       data-notes="Jelaskan 4 elemen wajib pada halaman produk (Shopee, Tokopedia, GoFood, atau website sendiri) yang membuat pengunjung berani menekan tombol Beli.">
       <div class="max-w-6xl mx-auto space-y-5">
         <div>
-          <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-emeraldSage">SLIDE 09 • HALAMAN PENJUALAN</span>
-          <h2 class="text-2xl sm:text-4xl font-extrabold text-espresso mt-1">4 Elemen Visual yang Membuat Pembeli Klik "Beli"</h2>
+          <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-emeraldSage">SLIDE 09 • HALAMAN
+            PENJUALAN</span>
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-espresso mt-1">4 Elemen Visual yang Membuat Pembeli Klik
+            "Beli"</h2>
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
           <!-- Left: Mock Product Page Wireframe -->
           <div class="lg:col-span-5 editorial-card rounded-2xl p-5 space-y-4 border-2 border-slate-200">
-            <div class="flex items-center justify-between text-xs font-bold text-slate-500 border-b border-slate-200 pb-2">
+            <div
+              class="flex items-center justify-between text-xs font-bold text-slate-500 border-b border-slate-200 pb-2">
               <span>CONTOH HALAMAN PRODUK IDEAL</span>
               <span class="text-emeraldSage">SKOR KONVERSI TINGGI</span>
             </div>
 
             <!-- 1. Hero Photo Box -->
-            <div class="h-32 rounded-xl bg-amber-100 border border-amber-300 flex flex-col items-center justify-center p-3 text-center">
-              <span class="px-2.5 py-0.5 rounded bg-terracotta text-white text-xs font-bold mb-1">1. FOTO UTAMA JERNIH</span>
-              <span class="text-xs sm:text-sm font-semibold text-espresso">Cahaya terang, fokus produk, &amp; ada perbandingan ukuran</span>
+            <div
+              class="h-32 rounded-xl bg-amber-100 border border-amber-300 flex flex-col items-center justify-center p-3 text-center">
+              <span class="px-2.5 py-0.5 rounded bg-terracotta text-white text-xs font-bold mb-1">1. FOTO UTAMA
+                JERNIH</span>
+              <span class="text-xs sm:text-sm font-semibold text-espresso">Cahaya terang, fokus produk, &amp; ada
+                perbandingan ukuran</span>
             </div>
 
             <!-- 2. Price & Hierarchy -->
             <div class="flex items-center justify-between">
               <div>
                 <div class="font-bold text-espresso text-base">Kopi Susu Gula Aren 1 Liter</div>
-                <div class="font-heading font-extrabold text-xl text-terracotta">Rp 65.000 <span class="text-xs line-through text-slate-400 font-normal">Rp 80.000</span></div>
+                <div class="font-heading font-extrabold text-xl text-terracotta">Rp 65.000 <span
+                    class="text-xs line-through text-slate-400 font-normal">Rp 80.000</span></div>
               </div>
               <span class="px-2.5 py-1 rounded bg-emerald-100 text-emeraldSage text-xs font-bold">2. HARGA JELAS</span>
             </div>
@@ -843,7 +979,8 @@
             </div>
 
             <!-- 4. CTA Button -->
-            <div class="p-3 rounded-xl bg-emeraldSage text-white text-center font-heading font-extrabold text-sm shadow-sm">
+            <div
+              class="p-3 rounded-xl bg-emeraldSage text-white text-center font-heading font-extrabold text-sm shadow-sm">
               4. BELI SEKARANG • KIRIM HARI INI
             </div>
           </div>
@@ -852,22 +989,26 @@
           <div class="lg:col-span-7 space-y-3.5 text-sm sm:text-base">
             <div class="editorial-card rounded-xl p-4 border-l-4 border-l-terracotta">
               <strong class="text-espresso text-base block">1. Foto Utama Terang &amp; Jujur (Product Hero)</strong>
-              <span class="text-slate-600">Gunakan cahaya matahari dari jendela samping (hindari lampu kuning redup) serta tampilkan isi dalam produk agar pembeli tidak merasa tertipu.</span>
+              <span class="text-slate-600">Gunakan cahaya matahari dari jendela samping (hindari lampu kuning redup)
+                serta tampilkan isi dalam produk agar pembeli tidak merasa tertipu.</span>
             </div>
 
             <div class="editorial-card rounded-xl p-4 border-l-4 border-l-terracotta">
               <strong class="text-espresso text-base block">2. Hierarki Harga &amp; Keunggulan Utama</strong>
-              <span class="text-slate-600">Tulis 3 poin manfaat singkat (misal: "100% Gula Aren Murni, Tahan 5 Hari di Kulkas") daripada paragraf panjang yang malas dibaca.</span>
+              <span class="text-slate-600">Tulis 3 poin manfaat singkat (misal: "100% Gula Aren Murni, Tahan 5 Hari di
+                Kulkas") daripada paragraf panjang yang malas dibaca.</span>
             </div>
 
             <div class="editorial-card rounded-xl p-4 border-l-4 border-l-emeraldSage">
               <strong class="text-espresso text-base block">3. Bukti Ulasan Pelanggan (Social Proof)</strong>
-              <span class="text-slate-600">90% pembeli online mengecek foto ulasan pembeli sebelumnya sebelum membayar. Dorong pelanggan mengunggah foto paket mereka.</span>
+              <span class="text-slate-600">90% pembeli online mengecek foto ulasan pembeli sebelumnya sebelum membayar.
+                Dorong pelanggan mengunggah foto paket mereka.</span>
             </div>
 
             <div class="editorial-card rounded-xl p-4 border-l-4 border-l-emeraldSage">
               <strong class="text-espresso text-base block">4. Tombol Aksi (CTA) Kontras &amp; Spesifik</strong>
-              <span class="text-slate-600">Gunakan warna tombol yang mencolok dari latar halaman dengan kalimat ajakan jelas seperti <em>"Pesan Sekarang via WhatsApp"</em>.</span>
+              <span class="text-slate-600">Gunakan warna tombol yang mencolok dari latar halaman dengan kalimat ajakan
+                jelas seperti <em>"Pesan Sekarang via WhatsApp"</em>.</span>
             </div>
           </div>
         </div>
@@ -881,20 +1022,24 @@
       data-notes="Bahas bagaimana Kopi Kenangan membangun merek lokal yang sangat mudah dikenali melalui konsistensi warna merah-hitam-krem, logo hati, dan penamaan menu yang dekat dengan keseharian anak muda.">
       <div class="max-w-6xl mx-auto space-y-5">
         <div>
-          <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-terracotta">SLIDE 10 • STUDI KASUS NYATA #1</span>
-          <h2 class="text-2xl sm:text-4xl font-extrabold text-espresso mt-1">Kopi Kenangan: Konsistensi Visual &amp; Identitas Lokal</h2>
+          <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-terracotta">SLIDE 10 • STUDI KASUS
+            NYATA #1</span>
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-espresso mt-1">Kopi Kenangan: Konsistensi Visual &amp;
+            Identitas Lokal</h2>
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
           <!-- Left: Brand Identity Summary -->
-          <div class="lg:col-span-5 editorial-card rounded-2xl p-6 flex flex-col justify-between space-y-4 border-t-4 border-t-terracotta">
+          <div
+            class="lg:col-span-5 editorial-card rounded-2xl p-6 flex flex-col justify-between space-y-4 border-t-4 border-t-terracotta">
             <div class="space-y-3">
               <span class="px-3 py-1 rounded-lg bg-amber-100 text-terracotta text-xs font-bold uppercase">
                 F&amp;B LOKAL INDONESIA
               </span>
               <h3 class="font-heading font-extrabold text-2xl text-espresso">Dari Ruko Kecil ke Merek Nasional</h3>
               <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-                Kopi Kenangan membuktikan bahwa kedai kopi lokal bisa bersaing dengan waralaba global berkat identitas visual dan bahasa komunikasi yang sangat konsisten.
+                Kopi Kenangan membuktikan bahwa kedai kopi lokal bisa bersaing dengan waralaba global berkat identitas
+                visual dan bahasa komunikasi yang sangat konsisten.
               </p>
             </div>
 
@@ -913,21 +1058,24 @@
             <div class="editorial-card rounded-2xl p-5 space-y-1.5">
               <h4 class="font-bold text-espresso text-lg">1. Logo &amp; Gelas yang "Instagrammable"</h4>
               <p class="text-sm sm:text-base text-slate-600">
-                Simbol hati sederhana dan tipografi tebal pada gelas membuat setiap pelanggan yang mengunggah foto kopi ke Instagram Story otomatis menjadi media promosi gratis.
+                Simbol hati sederhana dan tipografi tebal pada gelas membuat setiap pelanggan yang mengunggah foto kopi
+                ke Instagram Story otomatis menjadi media promosi gratis.
               </p>
             </div>
 
             <div class="editorial-card rounded-2xl p-5 space-y-1.5">
               <h4 class="font-bold text-espresso text-lg">2. Storytelling lewat Nama Menu yang Relatable</h4>
               <p class="text-sm sm:text-base text-slate-600">
-                Menggunakan nama akrab seperti <em>"Kopi Kenangan Mantan"</em> memicu percakapan dan mudah diingat oleh target pasar mahasiswa maupun pekerja muda.
+                Menggunakan nama akrab seperti <em>"Kopi Kenangan Mantan"</em> memicu percakapan dan mudah diingat oleh
+                target pasar mahasiswa maupun pekerja muda.
               </p>
             </div>
 
             <div class="editorial-card rounded-2xl p-5 space-y-1.5">
               <h4 class="font-bold text-espresso text-lg">3. Visual Aplikasi &amp; Gerai yang Seragam</h4>
               <p class="text-sm sm:text-base text-slate-600">
-                Warna, ikon, dan gaya banner promo di aplikasi pemesanan selalu selaras dengan tampilan fisik gerai sehingga membangun rasa percaya yang kuat.
+                Warna, ikon, dan gaya banner promo di aplikasi pemesanan selalu selaras dengan tampilan fisik gerai
+                sehingga membangun rasa percaya yang kuat.
               </p>
             </div>
           </div>
@@ -942,27 +1090,33 @@
       data-notes="Jelaskan bagaimana HMNS Perfume mengubah persepsi parfum lokal menjadi produk bernilai tinggi melalui kemasan minimalis, fotografi editorial, dan cerita aroma.">
       <div class="max-w-6xl mx-auto space-y-5">
         <div>
-          <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-emeraldSage">SLIDE 11 • STUDI KASUS NYATA #2</span>
-          <h2 class="text-2xl sm:text-4xl font-extrabold text-espresso mt-1">HMNS Perfume: Storytelling Visual &amp; Kemasan Minimalis</h2>
+          <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-emeraldSage">SLIDE 11 • STUDI KASUS
+            NYATA #2</span>
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-espresso mt-1">HMNS Perfume: Storytelling Visual &amp;
+            Kemasan Minimalis</h2>
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
           <!-- Left: Brand Identity Summary -->
-          <div class="lg:col-span-5 editorial-card rounded-2xl p-6 flex flex-col justify-between space-y-4 border-t-4 border-t-emeraldSage">
+          <div
+            class="lg:col-span-5 editorial-card rounded-2xl p-6 flex flex-col justify-between space-y-4 border-t-4 border-t-emeraldSage">
             <div class="space-y-3">
               <span class="px-3 py-1 rounded-lg bg-emerald-100 text-emeraldSage text-xs font-bold uppercase">
                 LIFESTYLE &amp; FRAGRANCE LOKAL
               </span>
-              <h3 class="font-heading font-extrabold text-2xl text-espresso">Menjual "Cerita &amp; Emosi" Lewat Visual</h3>
+              <h3 class="font-heading font-extrabold text-2xl text-espresso">Menjual "Cerita &amp; Emosi" Lewat Visual
+              </h3>
               <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-                Parfum tidak bisa dicium lewat layar HP. HMNS mengatasi tantangan ini dengan menerjemahkan karakter aroma ke dalam fotografi editorial dan desain kemasan minimalis.
+                Parfum tidak bisa dicium lewat layar HP. HMNS mengatasi tantangan ini dengan menerjemahkan karakter
+                aroma ke dalam fotografi editorial dan desain kemasan minimalis.
               </p>
             </div>
 
             <div class="p-4 rounded-xl bg-creamBg border border-slate-200 space-y-1.5">
               <div class="text-xs font-bold uppercase text-espresso">Kunci Keberhasilan:</div>
               <p class="text-sm text-slate-700 font-medium">
-                Botol kaca bersih + label tipografi rapi menciptakan kesan mewah (<em>premium perceived value</em>) dengan harga terjangkau.
+                Botol kaca bersih + label tipografi rapi menciptakan kesan mewah (<em>premium perceived value</em>)
+                dengan harga terjangkau.
               </p>
             </div>
           </div>
@@ -972,21 +1126,24 @@
             <div class="editorial-card rounded-2xl p-5 space-y-1.5">
               <h4 class="font-bold text-espresso text-lg">1. Kemasan Minimalis yang Berani Tampil Beda</h4>
               <p class="text-sm sm:text-base text-slate-600">
-                Saat banyak parfum lokal memakai botol penuh hiasan ramai, HMNS memilih desain bersih dengan tipografi tegas sehingga langsung menonjol di rak maupun feed media sosial.
+                Saat banyak parfum lokal memakai botol penuh hiasan ramai, HMNS memilih desain bersih dengan tipografi
+                tegas sehingga langsung menonjol di rak maupun feed media sosial.
               </p>
             </div>
 
             <div class="editorial-card rounded-2xl p-5 space-y-1.5">
               <h4 class="font-bold text-espresso text-lg">2. Fotografi Mood &amp; Pencahayaan Dramatis</h4>
               <p class="text-sm sm:text-base text-slate-600">
-                Setiap varian memiliki warna dan suasana foto berbeda—aroma segar divisualisasikan dengan cahaya pagi cerah, sementara aroma malam memakai bayangan hangat.
+                Setiap varian memiliki warna dan suasana foto berbeda—aroma segar divisualisasikan dengan cahaya pagi
+                cerah, sementara aroma malam memakai bayangan hangat.
               </p>
             </div>
 
             <div class="editorial-card rounded-2xl p-5 space-y-1.5">
               <h4 class="font-bold text-espresso text-lg">3. Copywriting Naratif di Balik Setiap Produk</h4>
               <p class="text-sm sm:text-base text-slate-600">
-                Alih-alih hanya menulis daftar bahan kimia, setiap postingan menceritakan momen penggunaan parfum tersebut dalam kehidupan sehari-hari.
+                Alih-alih hanya menulis daftar bahan kimia, setiap postingan menceritakan momen penggunaan parfum
+                tersebut dalam kehidupan sehari-hari.
               </p>
             </div>
           </div>
@@ -997,18 +1154,23 @@
     <!-- *******************************************************************
          SLIDE 12: STUDI KASUS NYATA #3 — UMKM KULINER LOKAL DI TIKTOK & REELS
          ******************************************************************* -->
-    <section class="slide" data-slide="12" data-title="Studi Kasus #3: UMKM Kuliner Lokal di TikTok & Reels" data-era="Studi Kasus #3"
+    <section class="slide" data-slide="12" data-title="Studi Kasus #3: UMKM Kuliner Lokal di TikTok & Reels"
+      data-era="Studi Kasus #3"
       data-notes="Tunjukkan bahwa UMKM skala rumahan tidak butuh kamera mahal—cukup cahaya alami, video behind-the-scenes plating makanan, dan teks overlay yang jelas. Catatan: angka peningkatan di bawah adalah rentang estimasi ilustratif.">
       <div class="max-w-6xl mx-auto space-y-5">
         <div>
-          <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-terracotta">SLIDE 12 • STUDI KASUS NYATA #3</span>
-          <h2 class="text-2xl sm:text-4xl font-extrabold text-espresso mt-1">UMKM Kuliner Lokal di TikTok &amp; Instagram Reels</h2>
+          <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-terracotta">SLIDE 12 • STUDI KASUS
+            NYATA #3</span>
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-espresso mt-1">UMKM Kuliner Lokal di TikTok &amp;
+            Instagram Reels</h2>
         </div>
 
         <!-- Intinya Box -->
         <div class="intinya-box rounded-xl p-4 sm:p-5">
           <p class="text-base sm:text-lg text-espresso font-medium">
-            <strong class="text-terracotta font-extrabold">Intinya:</strong> Kedai makanan rumahan tidak butuh kamera bioskop mahal. Video vertikal 20 detik memakai kamera HP dengan <strong>cahaya matahari alami</strong> dan <strong>teks judul yang jelas</strong> sudah cukup mengundang antrean pembeli.
+            <strong class="text-terracotta font-extrabold">Intinya:</strong> Kedai makanan rumahan tidak butuh kamera
+            bioskop mahal. Video vertikal 20 detik memakai kamera HP dengan <strong>cahaya matahari alami</strong> dan
+            <strong>teks judul yang jelas</strong> sudah cukup mengundang antrean pembeli.
           </p>
         </div>
 
@@ -1020,23 +1182,27 @@
             <div class="space-y-3 text-sm sm:text-base">
               <div class="p-3.5 rounded-xl bg-creamBg border border-slate-200">
                 <strong class="text-terracotta block">1. Video Behind-the-Scenes (Proses Masak &amp; Plating)</strong>
-                <span class="text-slate-600">Menunjukkan dapur yang bersih, bahan segar yang melimpah, dan proses pengemasan yang higienis.</span>
+                <span class="text-slate-600">Menunjukkan dapur yang bersih, bahan segar yang melimpah, dan proses
+                  pengemasan yang higienis.</span>
               </div>
 
               <div class="p-3.5 rounded-xl bg-creamBg border border-slate-200">
                 <strong class="text-emeraldSage block">2. Pencahayaan Alami Tanpa Filter Berlebihan</strong>
-                <span class="text-slate-600">Merekam di dekat jendela atau teras pada pagi/sore hari membuat warna asli makanan terlihat segar dan menggugah selera.</span>
+                <span class="text-slate-600">Merekam di dekat jendela atau teras pada pagi/sore hari membuat warna asli
+                  makanan terlihat segar dan menggugah selera.</span>
               </div>
 
               <div class="p-3.5 rounded-xl bg-creamBg border border-slate-200">
                 <strong class="text-espresso block">3. Teks Overlay Informatif di 3 Detik Awal</strong>
-                <span class="text-slate-600">Menuliskan nama menu, harga, dan lokasi kota langsung di layar agar penonton langsung paham tanpa harus menebak.</span>
+                <span class="text-slate-600">Menuliskan nama menu, harga, dan lokasi kota langsung di layar agar
+                  penonton langsung paham tanpa harus menebak.</span>
               </div>
             </div>
           </div>
 
           <!-- Right: Illustrative Benchmark Summary -->
-          <div class="lg:col-span-5 editorial-card rounded-2xl p-6 flex flex-col justify-between space-y-4 bg-creamBg/70">
+          <div
+            class="lg:col-span-5 editorial-card rounded-2xl p-6 flex flex-col justify-between space-y-4 bg-creamBg/70">
             <div class="space-y-3">
               <span class="px-3 py-1 rounded-lg bg-amber-100 text-terracotta text-xs font-bold uppercase">
                 ESTIMASI DAMPAK VISUAL KONSISTEN*
@@ -1046,7 +1212,8 @@
               <div class="space-y-3 pt-2">
                 <div class="p-3.5 rounded-xl bg-white border border-slate-200">
                   <div class="text-xs text-slate-500 font-semibold">Jangkauan Penonton Lokal</div>
-                  <div class="font-heading font-extrabold text-xl text-emeraldSage mt-0.5">Naik ~2× hingga 4× lipat</div>
+                  <div class="font-heading font-extrabold text-xl text-emeraldSage mt-0.5">Naik ~2× hingga 4× lipat
+                  </div>
                   <div class="text-xs text-slate-600">Berkat tagar lokasi &amp; audio tren yang relevan</div>
                 </div>
 
@@ -1059,7 +1226,8 @@
             </div>
 
             <p class="text-xs text-slate-500 italic">
-              *Catatan: Angka di atas merupakan rentang estimasi ilustratif berdasarkan praktik umum pendampingan UMKM digital.
+              *Catatan: Angka di atas merupakan rentang estimasi ilustratif berdasarkan praktik umum pendampingan UMKM
+              digital.
             </p>
           </div>
         </div>
@@ -1069,15 +1237,18 @@
     <!-- *******************************************************************
          SLIDE 13: INTERAKTIF #3 — KUIS CEPAT PEMAHAMAN (4 SOAL PILIHAN GANDA)
          ******************************************************************* -->
-    <section class="slide" data-slide="13" data-title="Interaktif #3: Kuis Cepat Pemahaman (4 Soal)" data-era="Interaktif #3 • Kuis"
+    <section class="slide" data-slide="13" data-title="Interaktif #3: Kuis Cepat Pemahaman (4 Soal)"
+      data-era="Interaktif #3 • Kuis"
       data-notes="Ajak teman-teman mahasiswa menjawab 4 studi kasus singkat ini untuk menguji pemahaman materi visual branding UMKM.">
       <div class="max-w-4xl mx-auto space-y-5">
         <div class="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-terracotta">SLIDE 13 • INTERAKTIF #3</span>
+            <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-terracotta">SLIDE 13 • INTERAKTIF
+              #3</span>
             <h2 class="text-2xl sm:text-4xl font-extrabold text-espresso mt-1">Kuis Cepat Pemahaman (4 Soal)</h2>
           </div>
-          <div class="px-4 py-2 rounded-xl bg-white border border-slate-300 shadow-sm text-sm sm:text-base font-extrabold text-emeraldSage">
+          <div
+            class="px-4 py-2 rounded-xl bg-white border border-slate-300 shadow-sm text-sm sm:text-base font-extrabold text-emeraldSage">
             Skor Kamu: <span id="quiz-score-display">0 / 4</span>
           </div>
         </div>
@@ -1099,10 +1270,12 @@
           <div id="quiz-feedback-box" class="hidden p-4 rounded-xl border text-sm sm:text-base leading-relaxed"></div>
 
           <div class="flex items-center justify-between pt-3 border-t border-slate-200">
-            <button id="btn-quiz-restart" type="button" class="px-4 py-2.5 rounded-xl bg-creamBg hover:bg-slate-200 border border-slate-300 text-sm font-bold text-espresso transition cursor-pointer">
+            <button id="btn-quiz-restart" type="button"
+              class="px-4 py-2.5 rounded-xl bg-creamBg hover:bg-slate-200 border border-slate-300 text-sm font-bold text-espresso transition cursor-pointer">
               ↻ Ulangi Kuis
             </button>
-            <button id="btn-quiz-next" type="button" disabled class="px-5 py-2.5 rounded-xl bg-terracotta disabled:opacity-40 hover:bg-amber-600 text-white font-extrabold text-sm transition cursor-pointer">
+            <button id="btn-quiz-next" type="button" disabled
+              class="px-5 py-2.5 rounded-xl bg-terracotta disabled:opacity-40 hover:bg-amber-600 text-white font-extrabold text-sm transition cursor-pointer">
               Soal Berikutnya →
             </button>
           </div>
@@ -1118,16 +1291,20 @@
       <div class="max-w-6xl mx-auto space-y-5">
         <div class="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-emeraldSage">SLIDE 14 • KESIMPULAN &amp; REFERENSI</span>
-            <h2 class="text-2xl sm:text-4xl font-extrabold text-espresso mt-1">Kesimpulan Utama &amp; Daftar Pustaka</h2>
+            <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-emeraldSage">SLIDE 14 • KESIMPULAN
+              &amp; REFERENSI</span>
+            <h2 class="text-2xl sm:text-4xl font-extrabold text-espresso mt-1">Kesimpulan Utama &amp; Daftar Pustaka
+            </h2>
           </div>
 
-          <button id="btn-copy-all-refs" type="button" class="px-4 py-2.5 rounded-xl bg-emeraldSage hover:bg-emerald-700 text-white font-bold text-sm shadow-sm transition cursor-pointer">
+          <button id="btn-copy-all-refs" type="button"
+            class="px-4 py-2.5 rounded-xl bg-emeraldSage hover:bg-emerald-700 text-white font-bold text-sm shadow-sm transition cursor-pointer">
             📋 Salin Daftar Pustaka
           </button>
         </div>
 
-        <div id="copy-toast" class="hidden p-3 rounded-xl bg-emerald-100 border border-emeraldSage text-emerald-900 font-bold text-sm text-center">
+        <div id="copy-toast"
+          class="hidden p-3 rounded-xl bg-emerald-100 border border-emeraldSage text-emerald-900 font-bold text-sm text-center">
           ✓ Seluruh daftar pustaka berhasil disalin ke clipboard!
         </div>
 
@@ -1135,22 +1312,26 @@
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div class="editorial-card rounded-2xl p-4 sm:p-5 border-l-4 border-l-terracotta">
             <h3 class="font-bold text-espresso text-base sm:text-lg">1. Visual Rapi = Kepercayaan Pembeli</h3>
-            <p class="text-sm text-slate-600 mt-1">Identitas visual yang konsisten membuat produk UMKM terlihat profesional dan layak dihargai lebih baik.</p>
+            <p class="text-sm text-slate-600 mt-1">Identitas visual yang konsisten membuat produk UMKM terlihat
+              profesional dan layak dihargai lebih baik.</p>
           </div>
 
           <div class="editorial-card rounded-2xl p-4 sm:p-5 border-l-4 border-l-terracotta">
             <h3 class="font-bold text-espresso text-base sm:text-lg">2. Batasi Warna &amp; Jenis Huruf</h3>
-            <p class="text-sm text-slate-600 mt-1">Terapkan aturan warna 60-30-10 dan maksimal 2 jenis font agar poster promo mudah dibaca dalam 3 detik.</p>
+            <p class="text-sm text-slate-600 mt-1">Terapkan aturan warna 60-30-10 dan maksimal 2 jenis font agar poster
+              promo mudah dibaca dalam 3 detik.</p>
           </div>
 
           <div class="editorial-card rounded-2xl p-4 sm:p-5 border-l-4 border-l-emeraldSage">
             <h3 class="font-bold text-espresso text-base sm:text-lg">3. Gunakan Alur Konten Funnel</h3>
-            <p class="text-sm text-slate-600 mt-1">Seimbangkan video pendek (Awareness), edukasi/testimoni (Trust), dan penawaran promo (Closing).</p>
+            <p class="text-sm text-slate-600 mt-1">Seimbangkan video pendek (Awareness), edukasi/testimoni (Trust), dan
+              penawaran promo (Closing).</p>
           </div>
 
           <div class="editorial-card rounded-2xl p-4 sm:p-5 border-l-4 border-l-emeraldSage">
             <h3 class="font-bold text-espresso text-base sm:text-lg">4. Sesuaikan Desain dengan Target Pembeli</h3>
-            <p class="text-sm text-slate-600 mt-1">Pahami kebutuhan spesifik audiens (mahasiswa, pekerja, atau keluarga) sebelum menentukan gaya visual.</p>
+            <p class="text-sm text-slate-600 mt-1">Pahami kebutuhan spesifik audiens (mahasiswa, pekerja, atau keluarga)
+              sebelum menentukan gaya visual.</p>
           </div>
         </div>
 
@@ -1158,10 +1339,14 @@
         <div class="editorial-card rounded-2xl p-5 space-y-2.5 text-xs sm:text-sm">
           <div class="font-bold uppercase tracking-wider text-terracotta">Daftar Pustaka &amp; Sumber Rujukan:</div>
           <ul class="space-y-1.5 text-slate-700">
-            <li><strong>[1] Wheeler, A. (2017).</strong> <em>Designing Brand Identity: An Essential Guide for the Whole Branding Team</em> (5th ed.). John Wiley &amp; Sons.</li>
-            <li><strong>[2] Keller, K. L., &amp; Swaminathan, V. (2020).</strong> <em>Strategic Brand Management: Building, Measuring, and Managing Brand Equity</em> (5th ed.). Pearson.</li>
-            <li><strong>[3] Norman, D. A. (2013).</strong> <em>The Design of Everyday Things</em> (Revised &amp; Expanded ed.). Basic Books.</li>
-            <li><strong>[4] Nielsen Norman Group (NN/g).</strong> <em>Visual Hierarchy, E-Commerce Product Page UX, and Social Proof Guidelines</em>.</li>
+            <li><strong>[1] Wheeler, A. (2017).</strong> <em>Designing Brand Identity: An Essential Guide for the Whole
+                Branding Team</em> (5th ed.). John Wiley &amp; Sons.</li>
+            <li><strong>[2] Keller, K. L., &amp; Swaminathan, V. (2020).</strong> <em>Strategic Brand Management:
+                Building, Measuring, and Managing Brand Equity</em> (5th ed.). Pearson.</li>
+            <li><strong>[3] Norman, D. A. (2013).</strong> <em>The Design of Everyday Things</em> (Revised &amp;
+              Expanded ed.). Basic Books.</li>
+            <li><strong>[4] Nielsen Norman Group (NN/g).</strong> <em>Visual Hierarchy, E-Commerce Product Page UX, and
+                Social Proof Guidelines</em>.</li>
           </ul>
         </div>
       </div>
@@ -1172,10 +1357,12 @@
   <!-- =====================================================================
        SPEAKER NOTES DRAWER (TOGGLEABLE VIA BUTTON OR 'N' KEY)
        ===================================================================== -->
-  <aside id="speaker-notes-drawer" aria-label="Catatan Pembicara" class="fixed bottom-[74px] left-4 right-4 sm:left-auto sm:right-8 sm:w-[460px] z-30 hidden editorial-card rounded-2xl p-5 border-2 border-terracotta shadow-2xl">
+  <aside id="speaker-notes-drawer" aria-label="Catatan Pembicara"
+    class="fixed bottom-[74px] left-4 right-4 sm:left-auto sm:right-8 sm:w-[460px] z-30 hidden editorial-card rounded-2xl p-5 border-2 border-terracotta shadow-2xl">
     <div class="flex items-center justify-between mb-2">
       <span class="text-xs font-bold text-terracotta uppercase">Catatan Pembicara (Tips Presentasi)</span>
-      <button id="btn-close-notes" type="button" aria-label="Tutup catatan pembicara" class="text-slate-600 hover:text-espresso text-sm font-bold cursor-pointer">✕</button>
+      <button id="btn-close-notes" type="button" aria-label="Tutup catatan pembicara"
+        class="text-slate-600 hover:text-espresso text-sm font-bold cursor-pointer">✕</button>
     </div>
     <p id="speaker-notes-content" class="text-sm text-espresso leading-relaxed"></p>
   </aside>
@@ -1183,14 +1370,16 @@
   <!-- =====================================================================
        SLIDE OVERVIEW MODAL GRID (JUMP TO ANY SLIDE 1-14)
        ===================================================================== -->
-  <div id="overview-modal" role="dialog" aria-modal="true" aria-labelledby="overview-modal-title" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-espresso/75 backdrop-blur-sm">
+  <div id="overview-modal" role="dialog" aria-modal="true" aria-labelledby="overview-modal-title"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-espresso/75 backdrop-blur-sm">
     <div class="editorial-card rounded-2xl max-w-5xl w-full max-h-[86vh] flex flex-col overflow-hidden">
       <div class="p-5 border-b border-slate-200 flex items-center justify-between bg-creamBg">
         <div>
           <span class="text-xs font-bold text-terracotta uppercase">NAVIGASI CEPAT</span>
           <h2 id="overview-modal-title" class="text-xl font-extrabold text-espresso">Pilih Slide (1 – 14)</h2>
         </div>
-        <button id="btn-close-overview" type="button" aria-label="Tutup daftar slide" class="w-10 h-10 rounded-xl bg-white hover:bg-slate-200 border border-slate-300 text-espresso font-bold cursor-pointer">
+        <button id="btn-close-overview" type="button" aria-label="Tutup daftar slide"
+          class="w-10 h-10 rounded-xl bg-white hover:bg-slate-200 border border-slate-300 text-espresso font-bold cursor-pointer">
           ✕
         </button>
       </div>
@@ -1204,10 +1393,12 @@
   <!-- =====================================================================
        BOTTOM PRESENTATION NAVIGATION BAR
        ===================================================================== -->
-  <footer class="h-[66px] border-t border-slate-200 bg-white/95 backdrop-blur-md px-4 sm:px-8 flex items-center justify-between gap-4 relative z-30">
+  <footer
+    class="h-[66px] border-t border-slate-200 bg-white/95 backdrop-blur-md px-4 sm:px-8 flex items-center justify-between gap-4 relative z-30">
     <!-- Left: Slide Counter -->
     <div class="flex items-center gap-3">
-      <span id="slide-counter-badge" class="px-3.5 py-1.5 rounded-xl bg-creamBg border border-slate-300 text-sm font-extrabold text-espresso">
+      <span id="slide-counter-badge"
+        class="px-3.5 py-1.5 rounded-xl bg-creamBg border border-slate-300 text-sm font-extrabold text-espresso">
         1 / 14
       </span>
       <span id="footer-slide-title" class="hidden md:inline text-sm text-slate-600 truncate max-w-md font-medium">
@@ -1222,14 +1413,16 @@
 
     <!-- Right: Previous / Next Controls -->
     <div class="flex items-center gap-2.5">
-      <button id="btn-prev-slide" type="button" aria-label="Slide Sebelumnya" disabled class="px-4 py-2 rounded-xl bg-creamBg hover:bg-slate-200/80 disabled:opacity-35 disabled:pointer-events-none border border-slate-300 text-sm font-bold text-espresso flex items-center gap-1.5 transition cursor-pointer">
+      <button id="btn-prev-slide" type="button" aria-label="Slide Sebelumnya" disabled
+        class="px-4 py-2 rounded-xl bg-creamBg hover:bg-slate-200/80 disabled:opacity-35 disabled:pointer-events-none border border-slate-300 text-sm font-bold text-espresso flex items-center gap-1.5 transition cursor-pointer">
         <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
           <path d="M19 12H5M12 19l-7-7 7-7" stroke-linecap="round" stroke-linejoin="round" />
         </svg>
         <span>Sebelumnya</span>
       </button>
 
-      <button id="btn-next-slide" type="button" aria-label="Slide Berikutnya" class="px-5 py-2 rounded-xl bg-terracotta hover:bg-amber-600 disabled:opacity-35 disabled:pointer-events-none text-sm font-extrabold text-white flex items-center gap-1.5 shadow-sm transition cursor-pointer">
+      <button id="btn-next-slide" type="button" aria-label="Slide Berikutnya"
+        class="px-5 py-2 rounded-xl bg-terracotta hover:bg-amber-600 disabled:opacity-35 disabled:pointer-events-none text-sm font-extrabold text-white flex items-center gap-1.5 shadow-sm transition cursor-pointer">
         <span>Berikutnya</span>
         <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
           <path d="M5 12h14M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
@@ -1243,4 +1436,5 @@
        ===================================================================== -->
   <script src="script.js"></script>
 </body>
+
 </html>
